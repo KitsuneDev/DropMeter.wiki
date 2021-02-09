@@ -20,7 +20,6 @@ import { DropMeter, PluginMessage } from "./DropMeter";
 
 ## Packaging
 
-## Packaging
 
 | SDK Version Range  |  Manifest Documentation  |  Final File Extension |
 | -------------- | ------------------------ | --------------- |
