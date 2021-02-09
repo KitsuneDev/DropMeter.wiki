@@ -12,3 +12,5 @@ It should look like:
 }
 
 ```
+
+**BONUS: If you have a `favicon.ico` at the package root, it will be considered as an Icon for your Widget/Plugin.**
