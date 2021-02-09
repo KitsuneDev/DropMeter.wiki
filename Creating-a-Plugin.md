@@ -24,7 +24,7 @@ Notice: This Guide assumes familiarity with basic C# and NuGet Package Installat
 
 | SDK Version Range  |  Manifest Documentation  |  Final File Extension |
 | -------------- | ------------------------ | --------------- |
-|  **1.0.0 -> Present** |  WIP | **.dmx**
+|  **1.0.0 -> Present** |  [The Universal Manifest](https://github.com/GabrielTK/DropMeter/wiki/The-Universal-Manifest) | **.dmx**
 
 
 1. **Write** a JSON Manifest File. Documentation is available on the table above.
