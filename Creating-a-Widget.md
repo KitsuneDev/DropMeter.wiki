@@ -26,7 +26,7 @@ import { DropMeter, PluginMessage } from "./DropMeter";
 |  **1.0.0 -> Present** |  [The Universal Manifest](https://github.com/GabrielTK/DropMeter/wiki/The-Universal-Manifest) | **.dmx**
 
 
-1. **Write** a JSON Manifest File. Documentation is available on the table above.
+1. **Write** a JSON Manifest File, named `manifest.json`. Documentation is available on the table above.
     If your build runner supports it set it to be copied to your build output.
     * Don't forget to run a build after doing it, to copy the file.
 
